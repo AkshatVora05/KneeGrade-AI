@@ -1,0 +1,20 @@
+# 1. Large Model Weights (Skip for GitHub — hosted on HF Spaces LFS)
+/Model/
+
+# 2. Python Runtime Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 3. Local Virtual Environments
+.venv/
+venv/
+env/
+
+# 4. OS Files and Environment Secrets
+.DS_Store
+Thumbs.db
+.env
+*.env
+.env.*

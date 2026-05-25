@@ -1,0 +1,20 @@
+# 1. Project Dependencies (Installed via npm)
+/node_modules
+
+# 2. Next.js Local Build & Cache Directories
+/.next/
+/out/
+/build
+*.tsbuildinfo
+
+# 3. Environment Secrets (Kept out of Git for security)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 4. OS Files and Debug Logs
+.DS_Store
+npm-debug.log*
+Thumbs.db
